@@ -1,0 +1,122 @@
+.article {
+  padding-top: 80px;
+  padding-bottom: 120px;
+}
+.article__section {
+  position: relative;
+}
+.article__section:not(:last-child) {
+  margin-bottom: 80px;
+}
+
+.article__section-inner {
+  max-width: 744px;
+}
+.article__title-medium {
+  font-size: 36px;
+}
+.article__text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+  margin-bottom: 20px;
+}
+.article__text:last-child {
+  margin-bottom: 0;
+}
+.article__decor-wrapper {
+  position: relative;
+}
+
+.article__list {
+  margin-top: 0;
+  padding-left: 16px;
+  list-style-type: none;
+}
+
+.article__item {
+  margin-bottom: 12px;
+   position: relative;
+}
+
+.article__item::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  position: absolute;
+  left: -16px;
+  top: 50%;
+  translate: 0 -50%;
+  background-color: #3596ed;
+  border-radius: 50%;
+}
+
+.article__play-button {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 0;
+  width: 60px;
+  height: 60px;
+  background-color: #3596ed;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  -webkit-transition: opacity 0.3s ease-in-out;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.article__play-button:hover {
+  background-color: #3596ed;
+}
+.button:not(disabled):active {
+  background-color: #2a7ac0;
+}
+button.button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+.article__images {
+  position: relative;
+}
+.article__images--mb-40 {
+  margin-bottom: 40px;
+}
+
+@media (width <= 768px) {
+  .article__title-medium {
+    font-size: 32px;
+  }
+}
+@media (width <= 576px) {
+  .article {
+    padding-top: 60px;
+    padding-bottom: 80px;
+  }
+  .article__title-medium {
+    font-size: 28px;
+  }
+  .article__section:not(:last-child) {
+    margin-bottom: 60px;
+  }
+  .article__play-button {
+    width: 50px;
+    height: 50px;
+  }
+
+  .article__play-button img {
+    width: 18px;
+    height: 18px;
+  }
+}
