@@ -125,6 +125,12 @@
   flex-direction: column;
   gap: 10px;
   position: relative;
+  transition: background-color var(--transition), opacity var(--transition);
+}
+
+.hero__item:hover {
+  background-color: var(--secondary-color);
+  opacity: 0.9;
 }
 
 @media (width <= 992px) {
