@@ -1,0 +1,31 @@
+.burger {
+  display: none;
+}
+
+@media (width <= 992px) {
+  .burger {
+    position: relative;
+    width: 38px;
+    height: 33px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: var(--layer-3);
+    color: var(--accent-color);
+  }
+
+  .burger__icon-menu,
+  .burger--open .burger__icon-cross {
+    display: block;
+  }
+
+  .burger__icon-cross,
+  .burger--open .burger__icon-menu {
+    display: none;
+  }
+
+  .burger__icon-menu,
+  .burger__icon-cross {
+    fill: currentColor;
+  }
+}

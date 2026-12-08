@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html class="page" lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/index.css" />
+  <link rel="shortcut icon" href="./icons/favicon-32x32.ico" type="image/x-icon" />
+  <script src="./js/index.js" type="module"></script>
+  <title>Pulse</title>
+</head>
+
+<body class="page__body">
+  <header class="header">
+    <div class="container header__container">
+      <a href="/" class="logo header__logo">
+        <img src="./icons/logo-icon.svg" alt="fitness center logo">
+      </a>
+      <nav class="menu header__menu">
+        <ul class="menu__list">
+          <li class="menu__item">
+            <a href="#" class="menu__link">
+              HOME
+            </a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">
+              CATALOGS
+            </a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">
+              BLOG
+            </a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">
+              COLLECTIONS
+            </a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">
+              CONTACT US
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="header__actions-button" title="Cart" aria-label="Cart">
+          <svg width="38" height="33">
+            <use href="./icons/sprite.svg#cart" class="header__actions-icon"></use>
+          </svg>
+          <span class="header__actions-counter" aria-hidden="true">3</span>
+        </button>
+        <button class="header__actions-button" title="Search" aria-label="Search">
+          <svg width="29" height="29">
+            <use href="./icons/sprite.svg#search" class="header__actions-icon"></use>
+          </svg>
+        </button>
+        <button class="header__burger burger" aria-label="Open menu" aria-expanded="false" aria-controls="header__menu">
+          <svg width="25" height="22">
+            <use href="./icons/sprite.svg#menu-burger" class="burger__icon-menu"></use>
+            <use href="./icons/sprite.svg#menu-cross" class="burger__icon-cross"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <section class="hero">
+      <div class="container hero__container">
+        <h1 class="hero__title">POWER FROM&nbsp;WITHIN</h1>
+      </div>
+      <div class="container-large">
+        <div class="hero__inner">
+          <a href="#" class="hero__btn">
+            <svg class="hero__btn-svg" width="57" height="57">
+              <use href="./icons/sprite.svg#arrow-right" class="hero__btn-icon"></use>
+            </svg>
+          </a>
+          <img src="./img/hero-1.jpg" alt="a pull-up bar in the gym" class="hero__img">
+        </div>
+        <ul class="hero__list">
+          <li class="hero__item">
+            <h3 class="hero__item-subtitle">FITNESS</h3>
+            <h2 class="hero__item-title">IMPROVE YOUR STRENGH</h2>
+            <a href="#" class="hero__link">GET STARTED</a>
+          </li>
+          <li class="hero__item">
+            <h3 class="hero__item-subtitle">BODYBUILDING</h3>
+            <h2 class="hero__item-title">GET BEST BODY SHAPES</h2>
+            <a href="#" class="hero__link">GET STARTED</a>
+          </li>
+          <li class="hero__item">
+            <h3 class="hero__item-subtitle">CROSSFIT</h3>
+            <h2 class="hero__item-title">THE BEST DIETARY PLANS</h2>
+            <a href="#" class="hero__link">GET STARTED</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
