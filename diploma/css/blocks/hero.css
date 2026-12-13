@@ -46,28 +46,13 @@
 .hero__btn {
   position: absolute;
   left: 50%;
-  top: -61px;
-  width: 122px;
-  height: 122px;
+  top: 0;
+  transform: translateY(-50%);
+  width: clamp(4rem, 2.739rem + 6.3vw, 7.625rem);
+  height: clamp(4rem, 2.739rem + 6.3vw, 7.625rem);
   background-color: var(--secondary-color);
   border-radius: 50%;
   translate: -50% 0;
-}
-
-@media (width <= 992px) {
-  .hero__btn  {
-    top: -50px;
-    width: 100px;
-    height: 100px;
-  }
-}
-
-@media (width <= 576px) {
-  .hero__btn {
-    top: -32px;
-    width: 64px;
-    height: 64px;
-  }
 }
 
 .hero__btn-svg {
@@ -75,24 +60,10 @@
   left: 50%;
   top: 50%;
   translate: -50% -50%;
-  width: 57px;
-  height: 57px;
+  width: clamp(1.5rem, 0.783rem + 3.59vw, 3.563rem);
+  height: clamp(1.5rem, 0.783rem + 3.59vw, 3.563rem);
   fill: transparent;
   stroke: var(--bg-color);
-}
-
-@media (width <= 992px) {
-  .hero__btn-svg  {
-    width: 45px;
-    height: 45px;
-  }
-}
-
-@media (width <= 576px) {
-  .hero__btn-svg  {
-    width: 24px;
-    height: 24px;
-  }
 }
 
 .hero__img {
@@ -108,6 +79,7 @@
 
 .hero__list {
   display: flex;
+  gap: 2px;
 }
 
 @media (width <= 992px) {
@@ -125,12 +97,16 @@
   flex-direction: column;
   gap: 10px;
   position: relative;
-  transition: background-color var(--transition), opacity var(--transition);
+  transition: background-color var(--transition), opacity var(--transition), color var(--transition);
 }
 
 .hero__item:hover {
   background-color: var(--secondary-color);
   opacity: 0.9;
+}
+
+.hero__item:hover .hero__item-subtitle {
+  color: var(--bg-color);
 }
 
 @media (width <= 992px) {
@@ -152,6 +128,7 @@
   text-transform: uppercase;
   letter-spacing: 0.2em;
   color: var(--secondary-color);
+  transition: color var(--transition);
 }
 
 @media (width <=576px) {
@@ -199,13 +176,7 @@
   background-image: url('../../icons/arrow-right-icon.svg');
   background-repeat: no-repeat;
   background-size: cover;
-  width: 14px;
-  height: 14px;
+  width: clamp(0.875rem, 0.723rem + 0.76vw, 1.313rem);
+  height: clamp(0.875rem, 0.723rem + 0.76vw, 1.313rem);
   display: block;
-}
-
-@media (width <=576px) {
-  .hero__item-title {
-    font-size: 14px;
-  }
 }
