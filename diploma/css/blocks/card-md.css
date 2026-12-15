@@ -12,6 +12,9 @@
 
 .card-md__item {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 33px;
   transition: background-color var(--transition), color var(--transition), filter var(--transition);
 }
 
@@ -44,7 +47,6 @@
 }
 
 .card-md__img {
-  margin-bottom: 33px;
   transition: filter var(--transition), opacity var(--transition);
 }
 
@@ -58,7 +60,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px 38px;
-  margin-bottom: 14px;
 }
 
 .card-md__subtitle-name {
@@ -99,12 +100,12 @@
 }
 
 
-.card-md__item picture {
+.card-md__pic {
   position: relative;
   display: block;
 }
 
-.card-md__item picture::after {
+.card-md__pic::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -115,6 +116,6 @@
   pointer-events: none;
 }
 
-.card-md__item:hover picture::after {
+.card-md__item:hover .card-md__pic::after {
   opacity: 0.7;
 }
