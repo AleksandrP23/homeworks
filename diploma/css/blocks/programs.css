@@ -1,0 +1,72 @@
+.programs {
+  padding-block: 103px 136px;
+  overflow: hidden;
+  position: relative;
+}
+
+@media (width <= 992px) {
+  .programs {
+      padding-block: 100px 130px;
+  }
+}
+
+.programs::after {
+  content: "WITHIN";
+  font-weight: 600;
+  font-size: clamp(120px, 30vw, 397px);
+  text-transform: uppercase;
+  line-height: 98%;
+  position: absolute;
+  top: -12%;
+  right: -12%;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  z-index: var(--layer-negative);
+}
+
+.programs__container {
+  position: relative;
+}
+
+.programs__container::before {
+  content: '';
+  position: absolute;
+  left: -50%;
+  top: 50%;
+  translate: 50% -50%;
+  background: url('../../icons/decor-icon.svg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  max-width: 767px;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.programs__text {
+  max-width: 468px;
+  margin-inline: auto;
+  margin-bottom: 86px;
+  text-align: center;
+}
+
+.programs__title {
+  font-weight: 500;
+  font-size: clamp(3.125rem, 2.69rem + 2.17vw, 4.375rem);
+  color: #fff;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.programs__descr {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 169%;
+  color: #979797;
+}
+
+.programs__list {
+}
+
+  

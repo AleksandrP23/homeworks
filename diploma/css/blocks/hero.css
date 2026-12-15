@@ -77,106 +77,18 @@
   }
 }
 
-.hero__list {
-  display: flex;
-  gap: 2px;
-}
-
-@media (width <= 992px) {
-  .hero__list  {
-    flex-direction: column;
-  }
-}
-
-.hero__item {
+.hero__list .card-lg__item{
   min-height: 396px;
-  background-color: #fff;
-  flex: 1 1 0;
-  padding: 56px 56px 52px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  position: relative;
-  transition: background-color var(--transition), opacity var(--transition), color var(--transition);
-}
-
-.hero__item:hover {
-  background-color: var(--secondary-color);
-  opacity: 0.9;
-}
-
-.hero__item:hover .hero__item-subtitle {
-  color: var(--bg-color);
 }
 
 @media (width <= 992px) {
-  .hero__item  {
+  .hero__list .card-lg__item  {
     min-height: 280px;
   }
 }
 
 @media (width <=576px) {
-  .hero__item {
+  .hero__list .card-lg__item {
     min-height: 250px;
   }
-}
-
-.hero__item-subtitle {
-  font-family: var(--second-family);
-  font-weight: 600;
-  font-size: 20px;
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
-  color: var(--secondary-color);
-  transition: color var(--transition);
-}
-
-@media (width <=576px) {
-  .hero__item-subtitle {
-    font-size: 18px;
-  }
-}
-
-.hero__item-title {
-  font-weight: 600;
-  font-size: 42px;
-  text-transform: uppercase;
-  color: var(--bg-color);
-}
-
-@media (width <=576px) {
-  .hero__item-title {
-    font-size: 32px;
-  }
-}
-
-.hero__link {
-  font-family: var(--second-family);
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 144%;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--bg-color);
-  margin-top: auto;
-}
-
-.hero__link::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-}
-
-.hero__link::after {
-  content: '';
-  position: absolute;
-  right: 56px;
-  bottom: 56px;
-  background-image: url('../../icons/arrow-right-icon.svg');
-  background-repeat: no-repeat;
-  background-size: cover;
-  width: clamp(0.875rem, 0.723rem + 0.76vw, 1.313rem);
-  height: clamp(0.875rem, 0.723rem + 0.76vw, 1.313rem);
-  display: block;
 }

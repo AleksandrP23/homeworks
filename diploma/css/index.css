@@ -8,5 +8,10 @@
 @import "./blocks/header.css";
 @import "./blocks/menu.css";
 @import "./blocks/burger.css";
+@import "./blocks/card-lg.css";
+@import "./blocks/card-md.css";
 @import "./blocks/hero.css";
 @import "./blocks/about.css";
+@import "./blocks/ticker.css";
+@import "./blocks/training.css";
+@import "./blocks/programs.css";
