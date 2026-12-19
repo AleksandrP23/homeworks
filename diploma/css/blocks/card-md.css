@@ -1,13 +1,7 @@
 .card-md {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(375px, 1fr));
   gap: 10px;
-}
-
-@media (width <= 992px) {
-  .card-md {
-    flex-direction: column;
-  }
 }
 
 .card-md__item {
@@ -67,13 +61,8 @@
 }
 
 .card-md__img {
+  width: 100%;
   transition: filter var(--transition), opacity var(--transition);
-}
-
-@media (width <= 992px) {
-  .card-md__img {
-    width: 100%;
-  }
 }
 
 .card-md__subtitle {

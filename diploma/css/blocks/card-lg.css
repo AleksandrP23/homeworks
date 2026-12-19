@@ -1,12 +1,7 @@
 .card-lg {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
   gap: 2px;
-}
-
-@media (width <= 992px) {
-  .card-lg  {
-    flex-direction: column;
-  }
 }
 
 .card-lg__item {
