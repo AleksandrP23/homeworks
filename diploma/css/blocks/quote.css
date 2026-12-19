@@ -1,0 +1,189 @@
+.quote {}
+
+.quote__link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+  background: #f47521;
+  padding: 36px;
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 144%;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #141414;
+}
+
+.quote__link::after {
+  content: '';
+  background-image: url('../../icons/arrow-right-icon.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: clamp(0.875rem, 0.723rem + 0.76vw, 1.313rem);
+  height: clamp(0.875rem, 0.723rem + 0.76vw, 1.313rem);
+  display: block;
+}
+
+@media (any-hover: hover) {
+  .quote__link:hover {
+    opacity: 0.6;
+  }
+}
+
+.quote__inner {
+  display: flex;
+  min-height: 500px;
+}
+
+@media (width <= 992px) {
+  .quote__inner {
+    flex-direction: column;
+  }
+}
+
+@media (width <=576px) {
+  .quote__inner::before {
+    width: 120px;
+    height: 120px;
+    top: 34px;
+    right: -10px;
+  }
+}
+
+.quote__pic {
+  flex: 0 0 50%;
+  display: block;
+  overflow: hidden;
+}
+
+@media (width <=992px) {
+  .quote__pic {
+    flex: none;
+    height: 450px;
+  }
+}
+
+.quote__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.quote__figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 50%;
+  margin: 0;
+  padding: 60px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(rgba(92, 48, 18, 0.78), rgba(92, 48, 18, 0.78)), url('../../img/quote-2.jpg') center / cover no-repeat;
+  position: relative;
+}
+
+@media (width <=992px) {
+  .quote__figure {
+    padding: 100px 24px 48px;
+    flex: 0 0 auto;
+  }
+}
+
+.quote__figure::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  translate: -50% -50%;
+  background-image: url(../../img/marka.png);
+  width: 158px;
+  height: 158px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: block;
+}
+
+@media (width <=992px) {
+  .quote__figure::before {
+    left: 50%;
+    top: 0;
+  }
+}
+
+.quote__blockquote {
+  position: relative;
+  margin: 0;
+  padding: 150px 20px 65px;
+  max-width: 630px;
+}
+
+@media (width <=576px) {
+  .quote__blockquote {
+      padding:120px 20px 60px;
+  }
+}
+
+.quote__blockquote::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  transform: translateX(-50%);
+  background-image: url('../../icons/quote-icon.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media (width <=576px) {
+  .quote__blockquote::before {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.quote__blockquote::after {
+  content: "";
+  display: block;
+  width: 83px;
+  height: 3px;
+  background-color: #f47521;
+  margin: 42px auto 0;
+}
+
+.quote__blockquote-text {
+  font-weight: 400;
+  font-size: clamp(1.875rem, 1.332rem + 2.72vw, 3.438rem);
+  text-align: center;
+  color: #fff;
+  line-height: 1.4;
+  text-transform: uppercase;
+  margin: 0 0 24px;
+}
+
+.quote__caption {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.quote__role {
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  color: #fff;
+  opacity: 0.7;
+}
+
+.quote__author {
+  font-weight: 700;
+  font-size: 30px;
+  text-align: center;
+  color: #fff;
+}

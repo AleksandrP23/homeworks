@@ -1,5 +1,6 @@
 import BurgerMenu from "./burger.js";
 import { productSlider } from "./product-slider.js";
+import tabs from "./tabs.js";
 
 try {
   new BurgerMenu(
@@ -19,6 +20,7 @@ try {
     },
   );
   productSlider();
+  tabs();
 } catch (error) {
   console.error(error);
 }
