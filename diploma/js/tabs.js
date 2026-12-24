@@ -1,61 +1,50 @@
 export default function tabs() {
-  (function() {
-    const block = document.querySelector('.advantage');
+  /**
+   * Инициализация табов для одного блока.
+   * @param {Object} cfg
+   * @param {string} cfg.root         — селектор контейнера
+   * @param {string} cfg.btn          — селектор кнопок-табов
+   * @param {string} cfg.btnActive    — класс активной кнопки
+   * @param {string} cfg.panel        — селектор панелей
+   * @param {string} cfg.panelActive  — класс активной панели
+   */
+  function initTabs({ root, btn, btnActive, panel, panelActive }) {
+    const block = document.querySelector(root);
     if (!block) return;
 
-    const tabs = Array.from(block.querySelectorAll('.advantage__btn'));
-    const panels = Array.from(block.querySelectorAll('.advantage__panel'));
+    const tabs = Array.from(block.querySelectorAll(btn));
+    const panels = Array.from(block.querySelectorAll(panel));
 
-    /**
-     * Возвращает индекс таба по его id
-     */
-    function getTabIndexById(id) {
-      return tabs.findIndex(tab => tab.id === id);
-    }
+    if (!tabs.length || !panels.length) return;
 
-    /**
-     * Снимает активное состояние со всех табов
-     */
     function deactivateAllTabs() {
       tabs.forEach(tab => {
-        tab.classList.remove('advantage__btn_active');
+        tab.classList.remove(btnActive);
         tab.setAttribute('aria-selected', 'false');
         tab.setAttribute('tabindex', '-1');
       });
     }
 
-    /**
-     * Снимает активное состояние со всех панелей
-     */
     function deactivateAllPanels() {
-      panels.forEach(panel => {
-        panel.classList.remove('advantage__panel_active');
-        panel.setAttribute('aria-hidden', 'true');
+      panels.forEach(p => {
+        p.classList.remove(panelActive);
+        p.setAttribute('aria-hidden', 'true');
       });
     }
 
-    /**
-     * Активирует один таб
-     */
     function activateTab(tab) {
-      tab.classList.add('advantage__btn_active');
+      tab.classList.add(btnActive);
       tab.setAttribute('aria-selected', 'true');
       tab.setAttribute('tabindex', '0');
     }
 
-    /**
-     * Активирует панель по id, связанному с табом
-     */
     function activatePanel(panelId) {
-      const panel = block.querySelector(`#${panelId}`);
-      if (!panel) return;
-      panel.classList.add('advantage__panel_active');
-      panel.setAttribute('aria-hidden', 'false');
+      const p = block.querySelector(`#${panelId}`);
+      if (!p) return;
+      p.classList.add(panelActive);
+      p.setAttribute('aria-hidden', 'false');
     }
 
-    /**
-     * Переключает таб: деактивирует всё и активирует выбранный
-     */
     function switchTab(targetTab) {
       deactivateAllTabs();
       deactivateAllPanels();
@@ -63,18 +52,10 @@ export default function tabs() {
       activatePanel(targetTab.getAttribute('aria-controls'));
     }
 
-    /**
-     * Обработка клика по табу
-     */
     function handleTabClick(event) {
-      const tab = event.currentTarget;
-      switchTab(tab);
+      switchTab(event.currentTarget);
     }
 
-    /**
-     * Обработка клавиатуры для навигации по табам
-     * Поддерживает: ArrowLeft/Right/Up/Down, Home, End
-     */
     function handleTabKeydown(event) {
       const currentIndex = tabs.indexOf(event.currentTarget);
       let nextIndex = null;
@@ -104,16 +85,29 @@ export default function tabs() {
       nextTab.focus();
     }
 
-    /**
-     * Инициализация: навешиваем обработчики
-     */
-    function init() {
-      tabs.forEach(tab => {
-        tab.addEventListener('click', handleTabClick);
-        tab.addEventListener('keydown', handleTabKeydown);
-      });
-    }
+    tabs.forEach(tab => {
+      tab.addEventListener('click', handleTabClick);
+      tab.addEventListener('keydown', handleTabKeydown);
+    });
+  }
 
-    init();
-  })();
+  // ===== Запуск для всех блоков с табами =====
+
+  // блок «Преимущества»
+  initTabs({
+    root: '.advantage',
+    btn: '.advantage__btn',
+    btnActive: 'advantage__btn_active',
+    panel: '.advantage__panel',
+    panelActive: 'advantage__panel-active',
+  });
+
+  // блок «Расписание»
+  initTabs({
+    root: '.timetable',
+    btn: '.timetable__btn',
+    btnActive: 'timetable__btn-active', 
+    panel: '.timetable__panel',
+    panelActive: 'timetable__panel-active',
+  });
 }

@@ -36,9 +36,15 @@
   .advantage__nav {
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 14px 54px;
     border-bottom: 2px solid #000;
     padding-bottom: 15px;
+  }
+}
+
+@media (width <=576px) {
+  .advantage__nav {
+    flex-direction: column;
   }
 }
 

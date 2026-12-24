@@ -10,6 +10,7 @@
 @import "./blocks/burger.css";
 @import "./blocks/card-lg.css";
 @import "./blocks/card-md.css";
+@import "./blocks/card-md-horizontal.css";
 @import "./blocks/hero.css";
 @import "./blocks/about.css";
 @import "./blocks/ticker.css";
@@ -17,3 +18,4 @@
 @import "./blocks/programs.css";
 @import "./blocks/quote.css";
 @import "./blocks/advantage.css";
+@import "./blocks/timetable.css";
